@@ -2,11 +2,12 @@
 
 # Face Filters
 
-<img src="https://img.shields.io/badge/Unity-2019.2.0f1-000000?style=for-the-badge&logo=unity&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-Scripts-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-Unity-5C3EE8?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Platform-Desktop%20%7C%20Mobile-lightgrey?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Type-Computer%20Vision-FF6B6B?style=for-the-badge" />
+![Unity](https://img.shields.io/badge/Unity-2019.2.0f1-000000?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-Scripts-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-Unity-5C3EE8?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-Desktop%20%7C%20Mobile-lightgrey?style=for-the-badge)
+![Type](https://img.shields.io/badge/Type-Computer%20Vision-FF6B6B?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)
 
 <br/>
 
@@ -18,9 +19,7 @@
 
 ## Overview
 
-A computer vision pipeline built in Unity using the **OpenCV for Unity** plugin. The app accesses the webcam or device camera and runs multiple real-time processing modes: face detection and tracking, document scanning, marker detection, optical character recognition, and live sketch effects.
-
-Built as part of an undergraduate AR/VR development course.
+A computer vision pipeline built in Unity using the **OpenCV for Unity** plugin. Access the device camera and run multiple real-time processing modes: face detection and tracking, document scanning, marker detection, optical character recognition, and live sketch effects. A hands-on exploration of how CV algorithms can be integrated into interactive applications.
 
 ---
 
@@ -78,6 +77,6 @@ graph LR
 
 <div align="center">
 
-Built by [Akhila Susarla](https://github.com/Akhila-Susarla) · Undergrad AR/VR Course
+Built by [Akhila Susarla](https://github.com/Akhila-Susarla)
 
 </div>
